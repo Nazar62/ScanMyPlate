@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&amp;family=DM+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "emerald-ai": "#059669",
+                        "emerald-light": "#ecfdf5",
+                        "soft-gray": "#f8fafc",
+                        "dark-grey": "#334155",
+                    },
+                    fontFamily: {
+                        "syne": ["Syne", "sans-serif"],
+                        "dmsans": ["DM Sans", "sans-serif"]
+                    },
+                },
+            },
+        }
+    </script>
+<title>AI Light Scan Interface</title>
+<style type="text/tailwindcss">
+        @keyframes scan {
+            0% { top: 0%; opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { top: 100%; opacity: 0; }
+        }
+        @keyframes pulse-dot {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(0.8); }
+        }
+        .scan-line {
+            animation: scan 3s linear infinite;
+        }
+        .pulse-dot {
+            animation: pulse-dot 1.5s ease-in-out infinite;
+        }
+        .glass-panel-light {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(5, 150, 105, 0.2);
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-slate-50 font-dmsans text-slate-900 min-h-screen flex justify-center">
+<div class="relative w-full max-w-[430px] bg-white min-h-screen flex flex-col shadow-2xl overflow-hidden">
+<div class="h-12 w-full flex justify-between items-center px-8 pt-4 z-50 text-slate-900">
+<span class="text-sm font-bold">9:41</span>
+<div class="flex gap-1.5 items-center">
+<span class="material-symbols-outlined text-sm">signal_cellular_4_bar</span>
+<span class="material-symbols-outlined text-sm">wifi</span>
+<span class="material-symbols-outlined text-sm">battery_full</span>
+</div>
+</div>
+<header class="pt-4 px-6 pb-4 z-40">
+<div class="flex justify-center items-center gap-8 border-b border-slate-100 pb-2">
+<button class="text-emerald-ai font-syne font-bold text-sm tracking-wide relative">
+                    PHOTO
+                    <span class="absolute -bottom-2.5 left-0 w-full h-0.5 bg-emerald-ai"></span>
+</button>
+<button class="text-slate-400 font-syne font-bold text-sm tracking-wide hover:text-dark-grey transition-colors">BARCODE</button>
+<button class="text-slate-400 font-syne font-bold text-sm tracking-wide hover:text-dark-grey transition-colors">SEARCH</button>
+</div>
+</header>
+<main class="relative flex-1 flex flex-col items-center justify-center px-4">
+<div class="relative w-full aspect-[3/4] rounded-[2.5rem] overflow-hidden bg-slate-100 shadow-[0_20px_50px_rgba(0,0,0,0.1)]">
+<div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB6otVJMtACZq1ahI_UvB1wgPn1-75m_kDfhT6ZFw8y2F-jqmt_nVYkeqN_cucrB8kDbgijDqrmqg8EaRW4FfgU1FmhZXhHk4RYjmF-sRMxcxWIsbp4lskouu7FxiwvmD4M94xTj2qrnwWXkNfJoTfFzQJryob6EHeQmpb5MVWQQGNZIJZgP0VUlftzL6CLr1qj4ekwGz4ul7BGk9NdFgORpaguXSBuiuhWgLA7Bjws-c5KeGAA0Q1-36RSseCDB5z6vRcHX2FuBnJk');"></div>
+<div class="absolute inset-0">
+<div class="scan-line absolute left-0 right-0 h-0.5 bg-gradient-to-r from-transparent via-emerald-ai to-transparent shadow-[0_0_15px_rgba(5,150,105,0.6)] z-30"></div>
+<div class="absolute inset-8 pointer-events-none">
+<div class="absolute top-0 left-0 w-8 h-8 border-t-4 border-l-4 border-emerald-ai rounded-tl-lg shadow-[0_0_10px_rgba(5,150,105,0.2)]"></div>
+<div class="absolute top-0 right-0 w-8 h-8 border-t-4 border-r-4 border-emerald-ai rounded-tr-lg shadow-[0_0_10px_rgba(5,150,105,0.2)]"></div>
+<div class="absolute bottom-0 left-0 w-8 h-8 border-b-4 border-l-4 border-emerald-ai rounded-bl-lg shadow-[0_0_10px_rgba(5,150,105,0.2)]"></div>
+<div class="absolute bottom-0 right-0 w-8 h-8 border-b-4 border-r-4 border-emerald-ai rounded-br-lg shadow-[0_0_10px_rgba(5,150,105,0.2)]"></div>
+</div>
+<div class="absolute top-6 left-1/2 -translate-x-1/2">
+<div class="glass-panel-light px-4 py-1.5 rounded-full flex items-center gap-2 shadow-sm">
+<span class="w-2 h-2 bg-emerald-ai rounded-full pulse-dot"></span>
+<span class="text-[10px] font-syne font-bold tracking-widest text-emerald-ai uppercase">AI Detecting...</span>
+</div>
+</div>
+<div class="absolute top-1/4 left-1/4">
+<div class="flex flex-col items-start">
+<div class="w-12 h-px bg-emerald-ai/40 -rotate-45 origin-left mb-1"></div>
+<div class="px-3 py-1 rounded-full border border-emerald-ai/30 bg-white/90 backdrop-blur-sm shadow-sm">
+<span class="text-[11px] font-bold text-emerald-ai">Salad</span>
+</div>
+</div>
+</div>
+<div class="absolute top-1/2 right-16">
+<div class="flex flex-col items-end">
+<div class="w-16 h-px bg-emerald-ai/40 rotate-12 origin-right mb-1"></div>
+<div class="px-3 py-1 rounded-full border border-emerald-ai/30 bg-white/90 backdrop-blur-sm shadow-sm">
+<span class="text-[11px] font-bold text-emerald-ai">Chicken</span>
+</div>
+</div>
+</div>
+<div class="absolute bottom-1/4 left-1/3">
+<div class="flex flex-col items-start">
+<div class="w-10 h-px bg-emerald-ai/40 -rotate-12 origin-left mb-1"></div>
+<div class="px-3 py-1 rounded-full border border-emerald-ai/30 bg-white/90 backdrop-blur-sm shadow-sm">
+<span class="text-[11px] font-bold text-emerald-ai">Rice</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="w-full flex items-center justify-between px-12 mt-8 mb-6">
+<button class="text-dark-grey/40 hover:text-dark-grey transition-colors">
+<span class="material-symbols-outlined text-2xl">flash_off</span>
+</button>
+<button class="group relative flex items-center justify-center">
+<div class="absolute w-20 h-20 rounded-full border-2 border-emerald-ai/20 group-hover:scale-105 transition-transform"></div>
+<div class="w-16 h-16 rounded-full bg-emerald-ai shadow-[0_8px_20px_rgba(5,150,105,0.3)] flex items-center justify-center">
+<div class="w-14 h-14 rounded-full border-2 border-white/30"></div>
+</div>
+</button>
+<button class="text-dark-grey/40 hover:text-dark-grey transition-colors">
+<span class="material-symbols-outlined text-2xl">flip_camera_ios</span>
+</button>
+</div>
+</main>
+<nav class="w-full bg-white border-t border-slate-100 px-2 pt-3 pb-8 flex justify-around items-center z-50">
+<a class="flex flex-col items-center gap-1 text-slate-400 w-full hover:text-emerald-ai transition-colors" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-emerald-ai w-full" href="#">
+<span class="material-symbols-outlined fill-current">photo_camera</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Scan</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 w-full hover:text-emerald-ai transition-colors" href="#">
+<span class="material-symbols-outlined">forum</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">AI Chat</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 w-full hover:text-emerald-ai transition-colors" href="#">
+<span class="material-symbols-outlined">schedule</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">History</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 w-full hover:text-emerald-ai transition-colors" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Profile</span>
+</a>
+</nav>
+<div class="absolute bottom-1 left-1/2 -translate-x-1/2 w-32 h-1 bg-slate-200 rounded-full"></div>
+</div>
+
+</body></html>

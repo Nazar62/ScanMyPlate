@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Daily Nutrition Report - ScanMyPlate</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec5b",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .donut-chart {
+            background: conic-gradient(#13ec5b 0% 83.6%, #e2e8f0 83.6% 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        .donut-chart::after {
+            content: "";
+            position: absolute;
+            width: 80%;
+            height: 80%;
+            background: white;
+            border-radius: 50%;
+        }
+        .pie-chart {
+            background: conic-gradient(
+                #13ec5b 0% 30%, 
+                #10b981 30% 75%, 
+                #34d399 75% 100%
+            );
+            border-radius: 50%;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen flex justify-center">
+<!-- Mobile Container (iPhone 15 Frame-like) -->
+<div class="w-full max-w-[430px] bg-white dark:bg-slate-950 min-h-screen shadow-2xl flex flex-col relative overflow-hidden">
+<!-- Header / Date Picker -->
+<header class="sticky top-0 z-20 bg-white/80 dark:bg-slate-950/80 backdrop-blur-md px-4 pt-6 pb-4 border-b border-slate-100 dark:border-slate-800">
+<div class="flex items-center justify-between">
+<button class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400">chevron_left</span>
+</button>
+<div class="flex flex-col items-center">
+<h1 class="text-sm font-semibold text-slate-500 uppercase tracking-widest">Nutrition Report</h1>
+<div class="flex items-center gap-2">
+<span class="text-xl font-bold">Today, Oct 24</span>
+<span class="material-symbols-outlined text-primary text-sm">calendar_today</span>
+</div>
+</div>
+<button class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400">chevron_right</span>
+</button>
+</div>
+</header>
+<!-- Main Content Scroll Area -->
+<main class="flex-1 overflow-y-auto pb-24">
+<!-- Hero Section: Split Timeline and Donut -->
+<section class="p-4 grid grid-cols-12 gap-4">
+<!-- Left: Meal Timeline -->
+<div class="col-span-5 flex flex-col gap-1">
+<h3 class="text-xs font-bold text-slate-400 uppercase mb-2">Logged Meals</h3>
+<div class="relative pl-6 border-l-2 border-slate-100 dark:border-slate-800 space-y-6">
+<!-- Breakfast -->
+<div class="relative">
+<div class="absolute -left-[33px] top-0 size-8 rounded-full border-4 border-white dark:border-slate-950 bg-slate-100 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Avocado toast on a white plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgIvkQ8PdrzTUXgxYumly0ZK27us4Nwo0aN18-EoCe8PENRG_jPs1F_bXDTeXplzdr4DC7puXt4KqgwIDrutWlBlNInrHFjWwKL9j9H3DmYKSdTQunFZk6bLy39oCVH7yRMKYoqq4y93bY72VCXz7ow8uoRN72pgdyEfIpaD9OL6vwhqbJ6QXqMiNzuWZKyJO1HNR-Ppw4RkQSWmv5hxv8D_ZoZgXPy6jfmbUNRHsV_FGYKJ3lwR1a1cPvYgjPjjO039tw-jjius9i"/>
+</div>
+<div class="flex flex-col">
+<span class="text-xs font-bold leading-tight">Breakfast</span>
+<span class="text-[10px] text-slate-500">8:30 AM</span>
+</div>
+</div>
+<!-- Lunch -->
+<div class="relative">
+<div class="absolute -left-[33px] top-0 size-8 rounded-full border-4 border-white dark:border-slate-950 bg-slate-100 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Healthy quinoa salad bowl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCruBvb_7VTga3dwZZFxrodltaIPlZ0YzYbsz6fqEFkjvx7RLVlzmJm3R9HJ7pmUtATHG_7Q2rvmcPLWTvckGj3w71Z0O3FQR-h_epcXpWIYXVMu5ynN2Dv29-OFhyntxxgnTJsIi7ew4M-sUDQIYOCkWGlvDXfqHXSAV8Y-EOZMZ7kmxvsedPzDhLXfJSjgeYuP0EG8diavqLn1l9gYTjFTQWnF5O9k1ezry2BB0m2WEyPD8HxIkI1CIO-Zq6HqdwN6VNvHF3BAe08"/>
+</div>
+<div class="flex flex-col">
+<span class="text-xs font-bold leading-tight">Lunch</span>
+<span class="text-[10px] text-slate-500">1:15 PM</span>
+</div>
+</div>
+<!-- Dinner -->
+<div class="relative">
+<div class="absolute -left-[33px] top-0 size-8 rounded-full border-4 border-white dark:border-slate-950 bg-slate-100 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Grilled salmon with vegetables" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVpSPoRjVJmp8hhwxutDSu3ZmeL3QHVT8CoA-fZhQ1fPrXIeuRHyFRBGnP60ulUKNzJWpHeKL08FrD-XmEy9z8Ko9jvlvoFuSECi5-GsoCErgdFTyoMYO6SBNxy8wZNDdihyudSfyzMUYdWNWB256ERlh_b6XAmbHhV_HJpdZvJ5PbagdmLrBoOsP0l1Ec3ap5a2yj58MS_vLPLHZ4sa1ZWdjaXL2f_mG2CcAgqqJ2He2SOOYpREMAbb7MwRJdV6xQAcXdDVef0IT0"/>
+</div>
+<div class="flex flex-col">
+<span class="text-xs font-bold leading-tight">Dinner</span>
+<span class="text-[10px] text-slate-500">7:00 PM</span>
+</div>
+</div>
+<!-- Snacks -->
+<div class="relative">
+<div class="absolute -left-[33px] top-0 size-8 rounded-full border-4 border-white dark:border-slate-950 bg-slate-100 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Handful of raw almonds" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMyz7kW1ZlV4ZXjAKQ0m5MgR-rE1VANuovGrnwEkz6myqqg-XrLGmLGjJwztJYbingKSPeQjV4gfuUOKZsDjnz213KD5VG3uT8SRGa2lVbr0vsfAx13yzSlR5AqAqYIVy_HXQ2tK5PUSkdwoA3BKLGHwtokTbKHTebqI5KNXe0KTGe8M8X4T-ITt_lfJ1nhA6ilDmZ_QY6hDOh_9UVx_VryprQHIzRXFQRdsKYCakv_H0vMt4XsieiDgwlCC94vqW3b9tesSSnhuPv"/>
+</div>
+<div class="flex flex-col">
+<span class="text-xs font-bold leading-tight">Snacks</span>
+<span class="text-[10px] text-slate-500">4:00 PM</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right: Calorie Donut -->
+<div class="col-span-7 flex flex-col items-center justify-center bg-primary/5 rounded-xl border border-primary/10 p-4">
+<div class="donut-chart size-36">
+<div class="z-10 flex flex-col items-center text-center">
+<span class="text-2xl font-black text-slate-900">1,840</span>
+<span class="text-[10px] font-bold text-slate-500 uppercase">/ 2,200 kcal</span>
+</div>
+</div>
+<div class="mt-4 flex items-center gap-1 bg-primary text-white text-[10px] font-bold px-2 py-1 rounded-full">
+<span class="material-symbols-outlined text-[12px]">trending_up</span>
+                        83% OF GOAL
+                    </div>
+</div>
+</section>
+<!-- Macronutrients Section -->
+<section class="px-4 py-6">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-lg font-bold">Macronutrients</h2>
+<span class="text-xs text-primary font-bold">Daily Split</span>
+</div>
+<div class="bg-slate-50 dark:bg-slate-900 rounded-2xl p-6 flex items-center gap-8">
+<div class="pie-chart size-32 shrink-0 shadow-lg"></div>
+<div class="flex flex-col gap-3 w-full">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="size-3 rounded-full bg-[#13ec5b]"></div>
+<span class="text-sm font-medium">Protein</span>
+</div>
+<span class="text-sm font-bold">30%</span>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="size-3 rounded-full bg-[#10b981]"></div>
+<span class="text-sm font-medium">Carbs</span>
+</div>
+<span class="text-sm font-bold">45%</span>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="size-3 rounded-full bg-[#34d399]"></div>
+<span class="text-sm font-medium">Fats</span>
+</div>
+<span class="text-sm font-bold">25%</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Micronutrients Section -->
+<section class="px-4 py-2">
+<h2 class="text-lg font-bold mb-4">Micronutrients</h2>
+<div class="space-y-4">
+<!-- Vit A -->
+<div class="space-y-1">
+<div class="flex justify-between text-xs font-semibold">
+<span>Vitamin A</span>
+<span class="text-slate-500">80%</span>
+</div>
+<div class="h-1 w-full bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 80%"></div>
+</div>
+</div>
+<!-- Vit C -->
+<div class="space-y-1">
+<div class="flex justify-between text-xs font-semibold">
+<span>Vitamin C</span>
+<span class="text-primary font-bold">100%</span>
+</div>
+<div class="h-1 w-full bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full shadow-[0_0_8px_rgba(19,236,91,0.5)]" style="width: 100%"></div>
+</div>
+</div>
+<!-- Vit D -->
+<div class="space-y-1">
+<div class="flex justify-between text-xs font-semibold">
+<span>Vitamin D</span>
+<span class="text-slate-500">40%</span>
+</div>
+<div class="h-1 w-full bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 40%"></div>
+</div>
+</div>
+<!-- Calcium -->
+<div class="space-y-1">
+<div class="flex justify-between text-xs font-semibold">
+<span>Calcium</span>
+<span class="text-slate-500">60%</span>
+</div>
+<div class="h-1 w-full bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 60%"></div>
+</div>
+</div>
+<!-- Iron -->
+<div class="space-y-1">
+<div class="flex justify-between text-xs font-semibold">
+<span>Iron</span>
+<span class="text-slate-500">55%</span>
+</div>
+<div class="h-1 w-full bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 55%"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- AI Insight Card -->
+<section class="p-4 mt-4">
+<div class="bg-primary/10 border border-primary/20 rounded-xl p-4 flex gap-4 items-start">
+<div class="size-10 rounded-lg bg-primary/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary fill-primary animate-pulse">lightbulb</span>
+</div>
+<div class="flex flex-col gap-1">
+<h4 class="text-sm font-bold text-slate-900 dark:text-white">AI Nutrition Insight</h4>
+<p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                            You are slightly low on <span class="font-bold text-primary">Fiber</span> today; consider adding beans or berries to your next meal.
+                        </p>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="absolute bottom-0 left-0 right-0 bg-white/90 dark:bg-slate-950/90 backdrop-blur-xl border-t border-slate-100 dark:border-slate-800 px-6 pt-3 pb-8 flex justify-between items-center z-30">
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">camera_enhance</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Scan</span>
+</a>
+<div class="relative -top-6">
+<button class="bg-primary text-slate-950 size-14 rounded-full shadow-lg shadow-primary/30 flex items-center justify-center border-4 border-white dark:border-slate-950">
+<span class="material-symbols-outlined text-3xl font-bold">add</span>
+</button>
+</div>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-primary">insert_chart</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Report</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Profile</span>
+</a>
+</nav>
+<!-- Home Indicator (iOS Style) -->
+<div class="absolute bottom-1.5 left-1/2 -translate-x-1/2 w-32 h-1 bg-slate-200 dark:bg-slate-800 rounded-full z-40"></div>
+</div>
+</body></html>

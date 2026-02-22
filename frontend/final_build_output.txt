@@ -1,0 +1,9 @@
+Downloading linux-x64-debug/linux-x64-flutter-gtk tools...          8.4s
+Downloading linux-x64-profile/linux-x64-flutter-gtk tools...         4.1s
+Downloading linux-x64-release/linux-x64-flutter-gtk tools...         4.7s
+Building Linux application...                                   
+/home/nazar/dev/Projects/UranAI/frontend/linux/flutter/ephemeral/.plugin_symlinks/flutter_secure_storage_linux/linux/include/json.hpp:24392:35: error: identifier '_json' preceded by whitespace in a literal operator declaration is deprecated [-Werror,-Wdeprecated-literal-operator]
+/home/nazar/dev/Projects/UranAI/frontend/linux/flutter/ephemeral/.plugin_symlinks/flutter_secure_storage_linux/linux/include/json.hpp:24400:49: error: identifier '_json_pointer' preceded by whitespace in a literal operator declaration is deprecated [-Werror,-Wdeprecated-literal-operator]
+/home/nazar/dev/Projects/UranAI/frontend/linux/flutter/ephemeral/.plugin_symlinks/flutter_secure_storage_linux/linux/include/json.hpp:24464:58: error: identifier '_json' preceded by whitespace in a literal operator declaration is deprecated [-Werror,-Wdeprecated-literal-operator]
+/home/nazar/dev/Projects/UranAI/frontend/linux/flutter/ephemeral/.plugin_symlinks/flutter_secure_storage_linux/linux/include/json.hpp:24465:58: error: identifier '_json_pointer' preceded by whitespace in a literal operator declaration is deprecated [-Werror,-Wdeprecated-literal-operator]
+Build process failed

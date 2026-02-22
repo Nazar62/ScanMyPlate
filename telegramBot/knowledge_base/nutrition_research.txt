@@ -1,0 +1,120 @@
+🥗 Category 1: Calorie & Dietary Guidelines
+1. USDA Dietary Guidelines for Americans 2020–2025
+
+Source: dietaryguidelines.gov
+Key findings: Limits on added sugars (<6% of calories), saturated fats (<10%), sodium (<2300mg), alcohol guidance, nutrient-dense food patterns across the lifespan
+Direct URL for PDF: https://www.dietaryguidelines.gov/sites/default/files/2020-12/Dietary_Guidelines_for_Americans_2020-2025.pdf
+
+2. Scientific Report of the 2020 Dietary Guidelines Advisory Committee
+
+Authors: USDA & HHS, 2020
+Key findings: Based on 1,500+ research articles, Americans chronically overconsume calories, saturated fats, sodium and added sugars across all life stages
+URL: https://www.dietaryguidelines.gov/sites/default/files/2020-07/ScientificReport_of_the_2020DietaryGuidelinesAdvisoryCommittee_first-print.pdf
+
+3. Dietary Guidelines for Americans 2025–2030 (Scientific Foundation)
+
+Source: realfood.gov, NIH Office of Nutrition Research, 2025
+Key findings: Broad scientific consensus that whole minimally processed foods, high-quality protein, fruits, vegetables, healthy fats and whole grains form the basis of a healthy diet
+URL: https://cdn.realfood.gov/Scientific%20Report.pdf
+
+
+💪 Category 2: Protein & Macronutrient Requirements
+4. ISSN Position Stand: Protein and Exercise
+
+Authors: Jäger R, Kerksick C, et al. Journal of the International Society of Sports Nutrition, 2017
+Key findings: 1.4–2.0g/kg/day sufficient for most exercising individuals; higher intakes (2.3–3.1g/kg) may be needed during caloric restriction to preserve lean mass; resistance exercise and protein intake are synergistic
+PubMed: https://pubmed.ncbi.nlm.nih.gov/28642676/
+Full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC2117006/
+
+5. ISSN Position Stand: Diets and Body Composition
+
+Authors: Antonio J, Peacock CA, et al. Journal of the International Society of Sports Nutrition, 2017
+Key findings: Caloric deficit drives fat loss; caloric surplus drives muscle gain; higher protein intakes during hypocaloric diets preserve lean mass; no single best diet for all individuals
+URL: https://link.springer.com/article/10.1186/s12970-017-0174-y
+
+6. IOM Dietary Reference Intakes (DRI) — Macronutrients
+
+Source: National Academies of Sciences / Institute of Medicine
+Key findings: Acceptable Macronutrient Distribution Ranges (AMDR): Protein 10–35%, Carbs 45–65%, Fat 20–35% of total calories; RDA for protein 0.8g/kg for sedentary adults
+Calculator: https://www.dietaryguidelines.gov/ (USDA DRI calculator)
+
+
+🫀 Category 3: Mediterranean Diet & Weight Management
+7. Mediterranean Diet in the Management and Prevention of Obesity
+
+Authors: Dominguez LJ, Veronese N, et al. Experimental Gerontology, 2023
+Key findings: 4 meta-analyses of RCTs showed greater BMI and body weight reduction with Mediterranean diet vs other diets; each 1-point increase in adherence score = 2% lower obesity risk
+PubMed: https://pubmed.ncbi.nlm.nih.gov/36792040/
+
+8. Mediterranean Diet and Obesity-Related Disorders: What is the Evidence?
+
+Authors: Muscogiuri G, Verde L, et al. Current Obesity Reports, 2022
+Key findings: Mediterranean diet reduces dyslipidemia, positively modulates gut microbiota, significantly decreases inflammation markers common to obesity-related disorders
+PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC9729142/
+
+9. PREDIMED-Plus Randomized Clinical Trial — Mediterranean Diet and Body Composition
+
+Authors: Konieczna J, Ruiz-Canela M, et al. JAMA Network Open, 2023
+Key findings: Energy-reduced Mediterranean diet combined with physical activity significantly reduced total and visceral fat while preserving lean mass in 1,521 older adults over 3 years
+PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC10585413/
+
+
+🍟 Category 4: Ultra-Processed Foods & NOVA Classification
+10. Ultra-Processed Food Exposure and Adverse Health Outcomes — Umbrella Review
+
+Authors: Lane MM, Gamage E, et al. BMJ, 2024
+Key findings: Highest quality evidence (class I/II) links ultra-processed food to cardiovascular disease mortality, type 2 diabetes, anxiety, depression, adverse sleep outcomes. Experimental evidence shows UPF diets cause ~500 kcal/day excess intake
+PubMed: https://pubmed.ncbi.nlm.nih.gov/38418082/
+PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC10899807/
+
+11. Ultra-Processed Foods and Health Outcomes: A Narrative Review
+
+Authors: Monteiro CA et al. Nutrients, 2020
+Key findings: Comprehensive review covering overweight, obesity, cardiovascular disease, type 2 diabetes, cancer, depression and all-cause mortality — no study reported beneficial health outcomes from UPF consumption
+URL: https://www.mdpi.com/2072-6643/12/7/1955
+
+12. The NOVA Food Classification and Ultra-Processing
+
+Authors: Monteiro CA et al. Public Health Nutrition / PMC, 2018
+Key findings: Original NOVA framework defining 4 food processing groups; Group 4 (ultra-processed) defined by industrial formulations with 5+ ingredients, additives and preservatives rarely used in home cooking
+PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC10261019/
+
+13. CDC NHANES Data Brief: Ultra-Processed Food Consumption 2021–2023
+
+Source: Centers for Disease Control and Prevention, 2025
+Key findings: 55% of total calories among Americans come from ultra-processed foods; youth consume 61.9%; top sources are sandwiches/burgers, sweet bakery products, savory snacks
+URL: https://www.cdc.gov/nchs/products/databriefs/db536.htm
+
+
+⏰ Category 5: Meal Timing & Chrono-Nutrition
+14. Chrononutrition in the Management of Diabetes
+
+Authors: Henry CJ, Kaur B, Quek RYC. Nutrition & Diabetes, 2020
+Key findings: Meals consumed early in the day improve postprandial glycemia; evening eating worsens blood glucose control regardless of glycemic index; time of day affects glucose metabolism via circadian rhythms
+URL: https://www.nature.com/articles/s41387-020-0109-6
+
+15. Chrononutrition and Energy Balance: How Meal Timing and Circadian Rhythms Shape Metabolic Health
+
+PMC, 2024
+Key findings: Early time-restricted eating (morning/early afternoon) significantly benefits weight control, glycemic regulation and lipid profiles; late meals reduce postprandial energy expenditure and elevate blood glucose; shift workers have substantially higher rates of obesity and metabolic disease
+PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC12252119/
+
+16. Culinary Strategies to Manage Glycemic Response in Type 2 Diabetes
+
+Authors: Murillo S, Mallol A, et al. Frontiers in Nutrition, 2022
+Key findings: Meal composition order (eating vegetables and protein before carbs), food preparation method, and meal timing all significantly affect postprandial glucose response; low glycemic index dietary patterns reduce HbA1c
+PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC9684673/
+
+
+🧒 Category 6: Age-Specific & Adolescent Nutrition
+17. WHO Child Growth Standards
+
+Source: World Health Organization
+Key findings: BMI-for-age reference values for children 0–19 years; percentile cut-offs for underweight (<5th), healthy weight (5th–84th), overweight (85th–94th), obese (≥95th)
+URL: https://www.who.int/tools/child-growth-standards
+
+18. CDC BMI-for-Age Growth Charts (2–20 years)
+
+Source: Centers for Disease Control and Prevention
+Key findings: Sex-specific BMI percentile charts for US children and adolescents; used for clinical assessment of weight status in youth
+URL: https://www.cdc.gov/growthcharts/clinical_charts.htm

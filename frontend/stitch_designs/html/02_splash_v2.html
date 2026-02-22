@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ScanMyPlate Splash Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec13",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102210",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Manrope', sans-serif;
+            min-height: max(884px, 100dvh);
+        }
+        .splash-gradient {
+            background: linear-gradient(180deg, rgba(19, 236, 19, 0.08) 0%, rgba(255, 255, 255, 1) 100%);
+        }
+        .plate-shadow {
+            box-shadow: 0 10px 40px -10px rgba(0,0,0,0.1), 0 0 0 1px rgba(0,0,0,0.05);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative mx-auto h-screen w-full max-w-[430px] overflow-hidden bg-white shadow-2xl flex flex-col justify-between splash-gradient">
+<div class="h-12 w-full"></div>
+<div class="flex flex-col items-center justify-center flex-grow px-8 text-center">
+<div class="relative w-72 h-72 mb-12 flex items-center justify-center">
+<div class="absolute inset-0 bg-primary/15 rounded-full blur-3xl scale-110"></div>
+<div class="relative z-10 w-full h-full flex items-center justify-center">
+<div class="relative flex items-center justify-center">
+<div class="w-60 h-60 bg-white dark:bg-slate-800 rounded-full border-[6px] border-slate-100 dark:border-slate-700 flex items-center justify-center plate-shadow relative overflow-hidden">
+<div class="w-44 h-44 rounded-full bg-cover bg-center opacity-95 transition-transform" data-alt="A healthy green salad on a white plate" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDmTUCToaYhP7itexBFaYIydd-KiYWCz81PKiTFfPMYqjvuYKSI9eqyGU4KdDs0RAecepwTXop6Z8xfrORbQJ26dfSkfXUyv0zNIFn130knBGhB3JfL8biHVg1mCW9jjFgQayaLd8i2kG0nDUCGguJaB1Xe9jGfenMEuSyx-0DK0BGRKTrH97FMJKi_IuII2CetiUKc6e4Xnp9w8rnOY8Yg5s8B4ESKjpV7TBuLituLInd04OyYpuaK4wQ4pINtPub-3EW0utNoXK_a');">
+</div>
+<div class="absolute inset-0 rounded-full border-[12px] border-black/[0.02] pointer-events-none"></div>
+</div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-24 h-48 bg-slate-900 rounded-2xl border-[3px] border-slate-800 shadow-2xl flex flex-col items-center p-1.5 overflow-hidden ring-4 ring-white/10">
+<div class="w-10 h-3 bg-black rounded-full mb-1"></div>
+<div class="w-full h-full bg-slate-800 rounded-lg relative overflow-hidden flex flex-col items-center justify-center">
+<div class="absolute inset-0 border-2 border-primary/40 m-2 rounded"></div>
+<div class="w-full h-1 bg-primary absolute top-1/2 left-0 shadow-[0_0_15px_rgba(19,236,19,1)] z-20"></div>
+<span class="material-symbols-outlined text-primary text-4xl opacity-50">qr_code_scanner</span>
+<div class="absolute inset-0 flex items-center justify-center opacity-40">
+<div class="w-16 h-16 rounded-full border-2 border-primary/30"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="space-y-2">
+<h1 class="text-4xl font-extrabold tracking-tight text-slate-900 dark:text-slate-100">
+                    Scan<span class="text-primary">My</span>Plate
+                </h1>
+<p class="text-lg font-light text-slate-600 dark:text-slate-400 tracking-wide">
+                    Know What's On Your Plate
+                </p>
+</div>
+</div>
+<div class="w-full px-12 pb-16 space-y-8">
+<div class="flex flex-col gap-3 w-full max-w-[200px] mx-auto">
+<div class="flex gap-6 justify-center">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal animate-pulse">Initializing app...</p>
+</div>
+<div class="rounded-full bg-primary/20 h-1.5 overflow-hidden">
+<div class="h-full rounded-full bg-primary" style="width: 45%;"></div>
+</div>
+</div>
+<div class="flex justify-center">
+<div class="w-32 h-1.5 bg-slate-200 dark:bg-slate-700 rounded-full"></div>
+</div>
+</div>
+</div>
+<div class="fixed inset-0 -z-10 bg-slate-100 hidden md:block"></div>
+
+</body></html>
